@@ -74,4 +74,6 @@ La salida en la consola mostrará el total de reproducciones y "likes" de la can
 
 ## 📝 Licencia
 
-Este proyecto está bajo la Licencia MIT. Consulta el archivo `LICENSE` para más detalles.
+Este proyecto es de código abierto y está distribuido bajo la **Licencia MIT**. Esto significa que eres libre de usar, copiar, modificar, fusionar, publicar, distribuir y vender copias del software.
+
+Para más detalles, consulta el archivo `LICENSE` en el repositorio.
